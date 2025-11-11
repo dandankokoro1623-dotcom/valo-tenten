@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #0f1923;
+  color: white;
+}
+.maps a {
+  display: inline-block;
+  padding: 15px 30px;
+  margin: 10px;
+  background: #ff4655;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.maps a:hover {
+  background: #ff6977;
+}
+img {
+  width: 300px;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+}
